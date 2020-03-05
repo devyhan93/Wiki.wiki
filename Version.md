@@ -1,5 +1,7 @@
 # Version
 
+# ~~정리중~~
+
 * 버전 번호는 점(dot)으로 구분되며 순서대로 다음과 같은 식의 구조를 가지고 있다.
 Major Version . Minor Version . Build or Maintenance Version
 

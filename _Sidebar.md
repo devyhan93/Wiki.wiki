@@ -2,5 +2,5 @@
 * [Wiki](Home#wiki-)
 * [Fundamental](Fundamental)
 * [MarkDown](MarkDown)
-* [Git](Git)
+* [Git](Git#깃git)
 * [Swift](Swift)

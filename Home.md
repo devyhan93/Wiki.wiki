@@ -11,7 +11,7 @@ Markdown|마크다운 문법에 관한 지식|2.0.0|
 
 ## Version update info
 * [v1.0.0](https://github.com/devyhan93/Wiki/commit/4264375cf6e21bcf44e51cfc9692c00055f666c0) 각 저장소의 위키 프로젝트의 데이터 마크다운 파일로 백업
-* [v2.0.0](https://github.com/devyhan93/Wiki/commit/24f57b60c66d3907e327614c42c5fdc6122dd0ba) 각 저장소의 위키 프로젝트 취합
+* [v2.0.0](https://github.com/devyhan93/Wiki/commit/24f57b60c66d3907e327614c42c5fdc6122dd0ba) 각 저장소의 위키 프로젝트 취합 및 디렉터리 구조 변경
 
 
 ## Document rule

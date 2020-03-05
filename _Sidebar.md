@@ -1,4 +1,4 @@
-## 목록
+## Wiki Link 🔗
 * [Wiki](Home)
 * [MarkDown](MarkDown)
 * [Git](Git)

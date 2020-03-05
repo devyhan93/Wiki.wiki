@@ -9,7 +9,12 @@ Git|Git에 대한 사용 경험과 그 밖의 협업도구|1.0.2|[🔗](https://
 Markdown|마크다운 문법에 관한 지식|1.0.2|[🔗](https://github.com/devyhan93/Markdown/wiki#마크다운markdown)
 > 버전정보는 [여기](Version)에서 확인 할 수 있다.
 
-## Document Rule
+## Version update info
+[v1.0.0]()각저장소의 위키 프로젝트 링크 연결
+[v2.0.0](https://github.com/devyhan93/Wiki/commit/24f57b60c66d3907e327614c42c5fdc6122dd0ba) 각 저장소의 위키 프로젝트 취합
+
+
+## Document rule
 * 모든 문서는 마크다운(MarkDown)으로 작성한다. 마크다운에 관한 문서는 [이곳](MarkDown)에서 확인 할 수 있다.
 * Wiki에서 작성 후에 문서의 내용을 복사하여 백업용 파일을 제작하여 저장소(repository)에 저장한다.
 * 백업용 파일과 위키의 파일경로(Directory)를 최대한 맞춰 보기 쉽게 정리한다.

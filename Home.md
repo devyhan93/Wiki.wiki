@@ -10,8 +10,8 @@ Markdown|마크다운 문법에 관한 지식|1.0.2|[🔗](https://github.com/de
 > 버전정보는 [여기](Version)에서 확인 할 수 있다.
 
 ## Version update info
-[v1.0.0]()각저장소의 위키 프로젝트 링크 연결
-[v2.0.0](https://github.com/devyhan93/Wiki/commit/24f57b60c66d3907e327614c42c5fdc6122dd0ba) 각 저장소의 위키 프로젝트 취합
+* [v1.0.0]()각저장소의 위키 프로젝트 링크 연결
+* [v2.0.0](https://github.com/devyhan93/Wiki/commit/24f57b60c66d3907e327614c42c5fdc6122dd0ba) 각 저장소의 위키 프로젝트 취합
 
 
 ## Document rule

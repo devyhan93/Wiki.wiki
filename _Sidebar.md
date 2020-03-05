@@ -1,5 +1,5 @@
 ## Wiki Link 🔗
-* [Wiki](Home)
+* [Wiki](#wiki-)
 * [MarkDown](MarkDown)
 * [Git](Git)
 * [Swift](Swift)

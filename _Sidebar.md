@@ -1,6 +1,6 @@
 ## Wiki Link 🔗
 * [Wiki](Home#wiki-)
 * [Fundamental](Fundamental#fundamental)
-* [MarkDown](MarkDown)
+* [MarkDown](MarkDown#마크다운markdown)
 * [Git](Git#깃git)
 * [Swift](Swift)

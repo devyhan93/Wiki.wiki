@@ -1,12 +1,12 @@
 # Wiki 📦
 
 ## Document info
-Menu|Contents|Version|Go Wiki
-|---|---|---|:---:|
-Fundamental|개발자에게 밑천이 되는 소프트웨어 공학 전반|2.0.0|[🔗](https://github.com/devyhan93/Wiki/wiki#fundamental)
-iOS|Swift를 통한 iOS 개발에 관한 지식|2.0.0|[🔗](https://github.com/devyhan93/Swift/wiki#스위프트swift)
-Git|Git에 대한 사용 경험과 그 밖의 협업도구|2.0.0|[🔗](https://github.com/devyhan93/Git/wiki#깃git)
-Markdown|마크다운 문법에 관한 지식|2.0.0|[🔗](https://github.com/devyhan93/Markdown/wiki#마크다운markdown)
+Menu|Contents|Version|
+|---|---|---|
+Fundamental|개발자에게 밑천이 되는 소프트웨어 공학 전반|2.0.0|
+iOS|Swift를 통한 iOS 개발에 관한 지식|2.0.0|
+Git|Git에 대한 사용 경험과 그 밖의 협업도구|2.0.0|
+Markdown|마크다운 문법에 관한 지식|2.0.0|
 > 버전정보는 [여기](Version)에서 확인 할 수 있다.
 
 ## Version update info

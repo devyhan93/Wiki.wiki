@@ -1,5 +1,67 @@
 # 1.스위프트(Swift) 문법🐣
-~~목차~~
+## 목차
+<details> 
+    <summary>목차 [접기/펼치기]</summary>
+
+* [1.스위프트(Swift) 문법🐣](#1스위프트Swift-문법)
+* [1.1.네이밍 룰/콘솔로그/문자열 보간법](#11네이밍-룰콘솔로그문자열-보간법)
+    * [1.1.1.네이밍 룰(Naming Rule)](#111네이밍-룰Naming-Rule)
+    * [1.1.2.콘솔로그(Console Log)](#112콘솔로그Console-Log)
+    * [1.1.3.문자열 보간법(String interpolation)](#113문자열-보간법String-interpolation)
+* [1.2.상수와 변수](#12상수와-변수)
+    * [1.2.1.상수(constant)](#121상수constant)
+    * [1.2.2.변수(variable)](#122변수variable)
+* [1.3.데이터 타입(Data Type)](#13데이터-타입Data-Type)
+    * [1.3.1.불리언(Boolean)](#131불리언Boolean)
+    * [1.3.2.정수형(Integer, Unsigned Integer)](#132정수형integer-unsigned-integer)
+    * [1.3.3.실수형(Float, Double)](#133실수형float-double)
+    * [1.3.4.문자형(Character, String)](#134문자형character-string)
+* [1.4.Any, AnyObject, nil](#14any-anyobject-nil)
+    * [1.4.1.Any](#141any)
+    * [1.4.2.AnyObject](#142anyobject)
+    * [1.4.3.nil](#143nil)
+* [1.5.컬렉션 타입(Collection Types)](#15컬렉션-타입collection-types)
+    * [1.5.1.Array](#151array)
+    * [1.5.2.Dictionary](#152dictionary)
+    * [1.5.3.Set](#153set)
+* [1.6.함수(function)](#16함수function)
+    * [1.6.1.함수의 기본 형태](#161함수의-기본-형태)
+    * [1.6.2.반환값이 없는 경우](#162반환값이-없는-경우)
+    * [1.6.3.매개변수가 없는 함수](#163매개변수가-없는-함수)
+    * [1.6.4.매개변수와 반환값이 없는 함수](#164매개변수와-반환값이-없는-함수)
+    * [1.6.5.함수 호출](#165함수-호출)
+    * [1.6.6.매개변수 기본 값](#166매개변수-기본-값)
+    * [1.6.7.전달인자 레이블(Argument Label)](#167전달인자-레이블argument-label)
+    * [1.6.8.가변 매개변수](#168가변-매개변수)
+    * [1.6.9.데이터 타입으로서의 함수](#169데이터-타입으로서의-함수)
+* [1.7.조건문](#17조건문)
+    * [1.7.1.if-else](#171if-else)
+    * [1.7.2.switch](#172switch)
+* [1.8.반복문](#18반복문)
+    * [1.8.1.for-in](#181for-in)
+    * [1.8.2.while](#182while)
+    * [1.8.3.repeat-while](#183repeat-while)
+* [1.9.옵셔널(Optional)](#19옵셔널optional)
+    * [1.9.1.옵셔널 사용 이유](#191옵셔널-사용-이유)
+    * [1.9.2.옵셔널 문법](#192옵셔널-문법)
+    * [1.9.3.암시적 추출 옵셔널(Implicitly Unwrapped Optional)](#193암시적-추출-옵셔널implicitly-unwrapped-optional)
+    * [1.9.4.옵셔널(Optional)](#194옵셔널optional)
+    * [1.9.5.옵셔널 추출(Optional Unwrapping)](#195옵셔널-추출optional-unwrapping)
+* [1.10.구조체(Structure)](#110구조체structure)
+    * [1.10.1.구조체 문법](#1101구조체-문법)
+    * [1.10.2.구조체 프로퍼티 및 메서드 구현](#1102구조체-프로퍼티-및-메서드-구현)
+    * [1.10.3.구조체 사용](#1103구조체-사용)
+* [1.11.클래스(Class)](#111클래스class)
+    * [1.11.1.클래스 문법](#1111클래스-문법)
+    * [1.11.2.프로퍼티 및 메서드 구현](#1112프로퍼티-및-메서드-구현)
+    * [1.11.3.클래스 사용](#1113클래스-사용)
+* [1.12.열거형(enum)](#112열거형enum)
+    * [1.12.1.열거형 사용](#1121열거형-사용)
+    * [1.12.2.원시값(rowValue)](#1122원시값rowValue)
+    * [1.12.3.원시값을 통한 초기화](#1123원시값을-통한-초기화)
+    * [1.12.4.열거형의 메서드](#1124열거형의-메서드)
+
+</details> 
 
 ## 1.1.네이밍 룰/콘솔로그/문자열 보간법
 ### 1.1.1.네이밍 룰(Naming Rule)
@@ -811,4 +873,132 @@ Sample.typeMethod() // type method
 // 컴파일 오류 발생
 // mutableReference.typeProperty = 400
 // mutableReference.typeMethod()
+```
+## 1.12.열거형(enum)
+Swift 열거형은 다른 언어의 열거형과 많이 다르다.
+* 유사한 종류의 여러 값을 한 곳에 모아서 정의한 것이다. 예) 요일, 월, 계절 등
+* enum 자체가 하나의 데이터 타입으로, 대문자 카멜케이스를 사용하여 이름을 정의한다.
+* 각 case는 소문자 카멜케이스로 정의한다.
+* 각 case는 그 자체가 고유의 값이다.(각 case에 자동으로 정수값이 할당되지 않음)
+* 각 case는 한 줄에 개별로도, 한 줄에 여러개도 정의할 수 있다.
+```swift
+enum 이름 {
+	case 이름1
+	case 이름2
+	case 이름3, 이름4, 이름5
+	// ...
+}
+
+// 예제
+enum BoostCamp {
+        case iosCamp
+        case androidCamp
+        case webCamp
+}
+```
+### 1.12.1.열거형 사용
+* 타입이 명확할 경우, 열거형의 이름을 생략 할 수 있다. 
+* switch 구문에서 사용하면 좋다.
+```swift
+enum Weekday {
+    case mon
+    case tue
+    case wed
+    case thu, fri, sat, sun
+}
+
+// 열거형 타입과 케이스를 모두 사용하여도 된다
+var day: Weekday = Weekday.mon
+
+// 타입이 명확하다면, 케이스 처럼 표현해도 무방하다
+day = .tue
+
+print(day) // tue
+
+// switch의 비교값에 열거형 타입이 위치할 때
+// 모든 열거형 케이스를 포함한다면
+// default를 작성할 필요가 없다
+switch day {
+case .mon, .tue, .wed, .thu:
+    print("평일입니다")
+case Weekday.fri:
+    print("불금 파티!!")
+case .sat, .sun:
+    print("신나는 주말!!")
+}
+```
+### 1.12.2.원시값(rowValue)
+* C 언어의 enum 처럼 정수값을 가질 수 있다.
+* rawValue는 case별로 각각 다른 값을 가져야한다.
+* 자동으로 1이 증가된 값이 할당된다.
+* rawValue를 반드시 지닐 필요가 없다면 굳이 만들지 않아도 된다.
+```swift
+enum Fruit: Int {
+    case apple = 0
+    case grape = 1
+    case peach
+    // case mango = 0
+    // mango와 apple의 원시값이 같으므로 
+    // mango 케이스의 원시값을 0으로 정의할 수 없다
+}
+
+print("Fruit.peach.rawValue == \(Fruit.peach.rawValue)")
+// Fruit.peach.rawValue == 2
+```
+정수 타입 뿐만 아니라, Hashable 프로토콜을 따르는 모든 타입을 원시값의 타입으로 지정 할 수있다.
+```swift
+enum School: String {
+    case elementary = "초등"
+    case middle = "중등"
+    case high = "고등"
+    case university
+}
+
+print("School.middle.rawValue == \(School.middle.rawValue)")
+// School.middle.rawValue == 중등
+
+// 열거형의 원시값 타입이 String일 때, 원시값이 지정되지 않았다면
+// case의 이름을 원시값으로 사용한다
+print("School.university.rawValue == \(School.university.rawValue)")
+// School.middle.rawValue == university
+```
+### 1.12.3.원시값을 통한 초기화
+* rawValue를 통해 초기화 할 수 있다.
+* rawValue가 case에 해당하지 않을 수 있으므로, rawValue를 통해 초기화 한 인스턴스는 옵셔널 타입이다.
+```swift
+// rawValue를 통해 초기화 한 열거형 값은 옵셔널 타입이므로 Fruit 타입이 아니다
+// let apple: Fruit = Fruit(rawValue: 0)
+let apple: Fruit? = Fruit(rawValue: 0)
+
+// if let 구문을 사용하면 rawValue에 해당하는 케이스를 곧바로 사용할 수 있다
+if let orange: Fruit = Fruit(rawValue: 5) {
+    print("rawValue 5에 해당하는 케이스는 \(orange)입니다")
+} else {
+    print("rawValue 5에 해당하는 케이스가 없습니다")
+} // rawValue 5에 해당하는 케이스가 없다
+```
+### 1.12.4.열거형의 메서드
+* swift의 열거형에는 메서드도 추가를 할 수 있다.
+```swift
+enum Month {
+    case dec, jan, feb
+    case mar, apr, may
+    case jun, jul, aug
+    case sep, oct, nov
+    
+    func printMessage() {
+        switch self {
+        case .mar, .apr, .may:
+            print("따스한 봄~")
+        case .jun, .jul, .aug:
+            print("여름 더워요~")
+        case .sep, .oct, .nov:
+            print("가을은 독서의 계절!")
+        case .dec, .jan, .feb:
+            print("추운 겨울입니다")
+        }
+    }
+}
+
+Month.mar.printMessage()
 ```

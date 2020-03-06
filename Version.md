@@ -1,4 +1,4 @@
-# 소프트웨어 버전 표기법()
+# 소프트웨어 버전 표기법(Software version notation)
 
 # ~~정리중~~
 

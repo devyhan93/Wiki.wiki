@@ -10,6 +10,7 @@ Markdown|마크다운 문법에 관한 지식|200305|
 
 * 각 메뉴의 버전전보는 업데이트 당일의 [yyMMdd](DateFormet) 로 일 1회 업데이트하여 표기한다.
 ## Version update info
+**현재 버전 정보 [v2.0.1]()**
 * [v1.0.0](https://github.com/devyhan93/Wiki/commit/4264375cf6e21bcf44e51cfc9692c00055f666c0) 각 저장소의 위키 프로젝트의 데이터 마크다운 파일로 백업
 * [v2.0.0](https://github.com/devyhan93/Wiki/commit/24f57b60c66d3907e327614c42c5fdc6122dd0ba) 각 저장소로 나누어져 있던 위키문서 Wiki저장소로 취합 및 백업 파일 디렉터리 구조 변경
     * [v2.0.1](https://github.com/devyhan93/Wiki/commit/3b615b12eeb791b039435acacbfb5eff8e23ff32) 사이드바(_Sidebar.md) 구조 변경

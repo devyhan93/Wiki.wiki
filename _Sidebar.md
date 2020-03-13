@@ -1,5 +1,5 @@
 ## Wiki Link 🔗
-**[Wiki](Home#wiki-)**
+**[Wiki Home](Home#wiki-)**
 * [Fundamental](Fundamental#fundamental)
     * [소프트웨어 버전](Version)
     * [알고리즘 문제](Algorithm)

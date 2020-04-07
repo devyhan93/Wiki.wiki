@@ -8,7 +8,7 @@
     * [네이밍 컨벤션](NamingConvention)
 * [MarkDown](MarkDown#마크다운markdown)
     * [마크다운 문법](Markdown_syntex)
-* [Git/Terminal](Git#깃git)
+* [Git](Git#깃git)/[Terminal](Terminal#터미널(Terminal))
     * [Git 기본](Git_basic)
     * [Git 응용](GitUse)
     * [Terminal](Terminal)

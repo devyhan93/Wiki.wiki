@@ -1,6 +1,6 @@
 # Wiki 📦
 
-## 보고 듣고 배운것들 = Wiki = 🧠
+### *보고 듣고 배운것들 = Wiki = 🧠*
 
 ## Document rule
 * 모든 문서는 마크다운(MarkDown)으로 작성한다. 마크다운에 관한 문서는 [이곳](MarkDown)에서 확인 할 수 있다.
